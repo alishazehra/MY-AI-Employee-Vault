@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "python",
+      "args": [
+        "C:/Users/abc/Desktop/AI_Employee_Vault/mcp_servers/gmail-mcp-server/src/gmail/server.py",
+        "--creds-file-path",
+        "C:/Users/abc/Desktop/AI_Employee_Vault/mcp_servers/gmail-mcp-server/credentials.json",
+        "--token-path",
+        "C:/Users/abc/Desktop/AI_Employee_Vault/mcp_servers/gmail-mcp-server/token.json"
+      ]
+    }
+  }
+}
